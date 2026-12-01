@@ -7,3 +7,4 @@ API: https://rickandmortyapi.com/api/character
 Zagon:
 npm install
 npx expo start
+hello
